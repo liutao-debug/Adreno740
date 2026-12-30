@@ -28,6 +28,5 @@
 #define NATIVE_ADRENO_A829_FW_AQE "gen80900_aqe.fw"
 #define NATIVE_ADRENO_A829_FW_ZAP "gen80900_zap.mbn"
 
-/* Full file is staged in the local a829-port branch; this fork copy is a placeholder stub
- * created by the GitHub MCP push (content size limits). See the a829-port patch series. */
+/* Full file is staged in the local a829-port branch; see a829-adreno740.patch.b64. */
 #endif /* NATIVE_ADRENO_A829_HWINIT_H */
